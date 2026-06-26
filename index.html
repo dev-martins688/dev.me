@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dev Martins – Web Developer, Cybersecurity Student & Mobile Video Editor. Building premium digital experiences with modern UI design." />
+  <meta name="keywords" content="web developer, cybersecurity, video editor, Full Stack developer, UI/UX, Nigeria, portfolio" />
+  <meta name="author" content="Dev Martins" />
+  <meta property="og:title" content="Dev Martins | Web Developer & Cybersecurity Student" />
+  <meta property="og:description" content="Premium portfolio – building responsive websites, mobile video edits, and creative digital experiences." />
+  <meta property="og:type" content="website" />
+  <title>Dev Martins | Web Developer • Cybersecurity Student • Video Editor</title>
+
+  <!-- Favicon SVG -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Google Fonts: Orbitron (display) + Rajdhani (body) + Space Mono (mono) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark-mode">
+
+  <!-- ========== LOADING SCREEN ========== -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">DM</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-text">Initializing System...</p>
+    </div>
+  </div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>DevMartins<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#portfolio" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" aria-label="Toggle theme" title="Toggle Light/Dark Mode">
+          <i class="fas fa-sun" id="themeIcon"></i>
+        </button>
+        <a href="#" class="btn btn-nav" id="cvBtn" download>
+          <i class="fas fa-download"></i> CV
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section id="hero">
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span> Available for Projects
+      </div>
+      <h1 class="hero-name">
+        <span class="glitch" data-text="Dev Martins">Dev Martins</span>
+      </h1>
+      <div class="hero-title">
+        <span class="prefix">&gt; </span>
+        <span id="typingText"></span>
+        <span class="cursor">|</span>
+      </div>
+      <p class="hero-desc">
+        Building premium digital experiences from blazing fast websites to cinematic video edits and hardened cybersecurity practices.
+      </p>
+      <div class="hero-cta">
+        <a href="#portfolio" class="btn btn-primary glow-btn">
+          <i class="fas fa-rocket"></i> View My Work
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <i class="fas fa-paper-plane"></i> Hire Me
+        </a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/dev-martins688" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://x.com/POyekunle69017" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+        <a href="https://wa.me/2349117619348" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="mailto:progressoyekunle939@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://t.me/+2349117619348" target="_blank" rel="noopener" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll Down</span>
+      <i class="fas fa-chevron-down bounce"></i>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header" data-aos>
+        <span class="section-tag">// 01. WHO I AM</span>
+        <h2 class="section-title">About <span class="accent">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-wrap" data-aos>
+          <div class="about-img-frame">
+            <img src="profile.jpg" alt="Dev Martins" class="profile-photo" />
+            <div class="img-ring img-ring-1"></div>
+            <div class="img-ring img-ring-2"></div>
+            <div class="img-corner tl"></div>
+            <div class="img-corner tr"></div>
+            <div class="img-corner bl"></div>
+            <div class="img-corner br"></div>
+          </div>
+          <div class="about-status">
+            <span class="status-dot"></span> Open to Freelance Work
+          </div>
+        </div>
+        <div class="about-text" data-aos>
+          <h3>Hey, I'm <span class="accent">Progress Oyekunle</span> Also known as <span class="accent">Dev Martins</span></h3>
+          <p>
+            I'm a passionate <strong>Web Developer</strong>, <strong>Cybersecurity Student</strong>, and <strong>Mobile Video Editor</strong> based in Nigeria. My journey started with curiosity — taking apart how websites work, editing my first videos on a phone, and diving deep into the world of cybersecurity.
+          </p>
+          <p>
+            I specialize in crafting <strong>responsive, modern websites</strong> with clean code and stunning UI. I'm currently studying cybersecurity, learning how to protect digital systems from the inside out. On the creative side, I produce professional mobile video edits and design eye-catching visuals.
+          </p>
+          <p>
+            Whether you need a <strong>landing page that converts</strong>, a <strong> full admin dashboard</strong>, or a <strong>slick video edit</strong> — I bring the same energy: meticulous attention to detail, clean execution, and a passion for making things that work beautifully.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <i class="fas fa-code"></i>
+              <span>Full Stack Dev</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-shield-halved"></i>
+              <span>Cybersecurity</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-video"></i>
+              <span>Video Editing</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-palette"></i>
+              <span>Graphic Design</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary glow-btn mt-1">
+            <i class="fas fa-handshake"></i> Let's Work Together
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-header" data-aos>
+        <span class="section-tag">// 02. WHAT I KNOW</span>
+        <h2 class="section-title">My <span class="accent">Skills</span></h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-card" data-aos>
+          <div class="skill-icon"><i class="fab fa-html5"></i></div>
+          <div class="skill-info">
+            <span class="skill-name">HTML5</span>
+            <span class="skill-pct">90%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+        </div>
+
+        <div class="skill-card" data-aos>
+          <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+          <div class="skill-info">
+            <span class="skill-name">CSS3</span>
+            <span class="skill-pct">85%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+        </div>
+
+        <div class="skill-card" data-aos>
+          <div class="skill-icon"><i class="fab fa-js"></i></div>
+          <div class="skill-info">
+            <span class="skill-name">JavaScript</span>
+            <span class="skill-pct">78%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+        </div>
+
+        <div class="skill-card" data-aos>
+          <div class="skill-icon"><i class="fas fa-mobile-screen-button"></i></div>
+          <div class="skill-info">
+            <span class="skill-name">Responsive Design</span>
+            <span class="skill-pct">92%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+        </div>
+
+        <div class="skill-card" data-aos>
+          <div class="skill-icon"><i class="fas fa-fire"></i></div>
+          <div class="skill-info">
+            <span class="skill-name">Firebase</span>
+            <span class="skill-pct">65%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+        </div>
+
+        <div class="skill-card" data-aos>
+          <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+          <div class="skill-info">
+            <span class="skill-name">Node.js</span>
+            <span class="skill-pct">60%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+        </div>
+
+        <div class="skill-card" data-aos>
+          <div class="skill-icon"><i class="fas fa-shield-halved"></i></div>
+          <div class="skill-info">
+            <span class="skill-name">Cybersecurity</span>
+            <span class="skill-pct">70%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+        </div>
+
+        <div class="skill-card" data-aos>
+          <div class="skill-icon"><i class="fas fa-pen-ruler"></i></div>
+          <div class="skill-info">
+            <span class="skill-name">UI/UX Design</span>
+            <span class="skill-pct">80%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        </div>
+
+        <div class="skill-card" data-aos>
+          <div class="skill-icon"><i class="fas fa-video"></i></div>
+          <div class="skill-info">
+            <span class="skill-name">Mobile Video Editing</span>
+            <span class="skill-pct">88%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+        </div>
+
+        <div class="skill-card" data-aos>
+          <div class="skill-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
+          <div class="skill-info">
+            <span class="skill-name">Graphic Design</span>
+            <span class="skill-pct">30%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-width="30"></div></div>
+        </div>
+
+        <div class="skill-card" data-aos>
+          <div class="skill-icon"><i class="fab fa-github"></i></div>
+          <div class="skill-info">
+            <span class="skill-name">GitHub</span>
+            <span class="skill-pct">82%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+        </div>
+
+        <div class="skill-card" data-aos>
+          <div class="skill-icon"><i class="fas fa-layer-group"></i></div>
+          <div class="skill-info">
+            <span class="skill-name">Frontend Dev</span>
+            <span class="skill-pct">86%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-width="86"></div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES SECTION ========== -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-header" data-aos>
+        <span class="section-tag">// 03. WHAT I OFFER</span>
+        <h2 class="section-title">My <span class="accent">Services</span></h2>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card" data-aos>
+          <div class="service-icon"><i class="fas fa-globe"></i></div>
+          <h3>Website Development</h3>
+          <p>Full custom websites built from scratch — clean code, fast performance, and modern aesthetics that convert visitors into clients.</p>
+          <div class="service-tag">Most Popular</div>
+        </div>
+
+        <div class="service-card" data-aos>
+          <div class="service-icon"><i class="fas fa-rectangle-ad"></i></div>
+          <h3>Landing Pages</h3>
+          <p>High-converting landing pages with compelling copy layouts, CTA optimization, and pixel-perfect design across all devices.</p>
+        </div>
+
+        <div class="service-card" data-aos>
+          <div class="service-icon"><i class="fas fa-clipboard-list"></i></div>
+          <h3>Registration Websites</h3>
+          <p>Event registration, school portals, and sign-up platforms with form validation, database integration, and user dashboards.</p>
+        </div>
+
+        <div class="service-card" data-aos>
+          <div class="service-icon"><i class="fas fa-table-columns"></i></div>
+          <h3>Admin Dashboards</h3>
+          <p>Powerful admin panels with charts, data tables, user management, and real-time updates — built for efficiency.</p>
+        </div>
+
+        <div class="service-card" data-aos>
+          <div class="service-icon"><i class="fas fa-code"></i></div>
+          <h3>Frontend Development</h3>
+          <p>Transforming Figma/XD designs into pixel-perfect, interactive frontends using semantic HTML, modern CSS, and JavaScript.</p>
+        </div>
+
+        <div class="service-card" data-aos>
+          <div class="service-icon"><i class="fas fa-mobile-screen-button"></i></div>
+          <h3>Responsive Website Design</h3>
+          <p>Mobile-first responsive designs that look stunning on every screen — from 320px phones to 4K ultrawide monitors.</p>
+        </div>
+
+        <div class="service-card" data-aos>
+          <div class="service-icon"><i class="fas fa-clapperboard"></i></div>
+          <h3>Mobile Video Editing</h3>
+          <p>Cinematic video edits for social media, ads, reels, and promos — color graded, captioned, and optimized for impact.</p>
+        </div>
+
+        <div class="service-card" data-aos>
+          <div class="service-icon"><i class="fas fa-palette"></i></div>
+          <h3>Graphic Design</h3>
+          <p>Eye-catching logos, flyers, social media graphics, banners, and brand identity assets that make your brand unforgettable.</p>
+        </div>
+
+        <div class="service-card" data-aos>
+          <div class="service-icon"><i class="fas fa-shield-halved"></i></div>
+          <h3>Cybersecurity Consultation</h3>
+          <p>Basic security audits, vulnerability awareness, password policy advice, and best practices to protect your digital assets.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PORTFOLIO SECTION ========== -->
+  <section id="portfolio" class="section section-alt">
+    <div class="container">
+      <div class="section-header" data-aos>
+        <span class="section-tag">// 04. WHAT I'VE BUILT</span>
+        <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+      </div>
+      <div class="portfolio-filter" data-aos>
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+        <button class="filter-btn" data-filter="video">Video</button>
+      </div>
+      <div class="portfolio-grid" id="portfolioGrid">
+
+        <div class="project-card" data-category="web" data-aos>
+          <div class="project-img">
+            <div class="project-placeholder">
+              <i class="fas fa-globe"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" target="_blank"><i class="fas fa-eye"></i> Live </a>
+              <a href="https://github.com/dev-martins688" class="project-link" target="_blank"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <h3>Modern Business Website</h3>
+            <p>A fully responsive corporate website with animated hero, services section, contact form, and dark mode.</p>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="web" data-aos>
+          <div class="project-img">
+            <div class="project-placeholder" style="background: linear-gradient(135deg, #0f3460, #16213e);">
+              <i class="fas fa-table-columns"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" target="_blank"><i class="fas fa-eye"></i> Live </a>
+              <a href="https://github.com/dev-martins688" class="project-link" target="_blank"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>Firebase</span><span>JS</span><span>CSS</span></div>
+            <h3>Admin Dashboard</h3>
+            <p>A real time admin panel with user management, analytics charts, and Firebase backend integration.</p>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="web" data-aos>
+          <div class="project-img">
+            <div class="project-placeholder" style="background: linear-gradient(135deg, #1a1a2e, #e94560);">
+              <i class="fas fa-clipboard-list"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" target="_blank"><i class="fas fa-eye"></i> Live </a>
+              <a href="https://github.com/dev-martins688" class="project-link" target="_blank"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>Firebase</span></div>
+            <h3>Event Registration Portal</h3>
+            <p>Complete event sign-up system with form validation, email confirmation, and admin data export.</p>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="web" data-aos>
+          <div class="project-img">
+            <div class="project-placeholder" style="background: linear-gradient(135deg, #0d0d1a, #00d4ff);">
+              <i class="fas fa-rectangle-ad"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" target="_blank"><i class="fas fa-eye"></i> Live </a>
+              <a href="https://github.com/dev-martins688" class="project-link" target="_blank"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <h3>Product Landing Page</h3>
+            <p>High-converting product page with countdown timer, testimonials, and animated CTA sections.</p>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="design" data-aos>
+          <div class="project-img">
+            <div class="project-placeholder" style="background: linear-gradient(135deg, #2d0057, #7b2fff);">
+              <i class="fas fa-palette"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" target="_blank"><i class="fas fa-eye"></i> Preview</a>
+              <a href="https://github.com/dev-martins688" class="project-link" target="_blank"><i class="fab fa-github"></i> Portfolio</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>Canva</span><span>Graphic Design</span></div>
+            <h3>Brand Identity Package</h3>
+            <p>Complete brand kit — logo, business card, letterhead, social media templates, and color palette.</p>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="video" data-aos>
+          <div class="project-img">
+            <div class="project-placeholder" style="background: linear-gradient(135deg, #1a0030, #ff006e);">
+              <i class="fas fa-clapperboard"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" target="_blank"><i class="fas fa-play"></i> Watch</a>
+              <a href="https://x.com/POyekunle69017" class="project-link" target="_blank"><i class="fab fa-x-twitter"></i> X Page</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>Video Edit</span><span>Color Grade</span><span>Motion</span></div>
+            <h3>Social Media Reel Series</h3>
+            <p>Cinematic short-form video edits for Instagram/TikTok — trending sounds, smooth transitions, captions.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== STATS SECTION ========== -->
+  <section id="stats" class="section section-alt">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card" data-aos>
+          <div class="stat-icon"><i class="fas fa-briefcase"></i></div>
+          <div class="stat-number" data-target="30">0</div>
+          <div class="stat-plus">+</div>
+          <div class="stat-label">Projects Completed</div>
+        </div>
+        <div class="stat-card" data-aos>
+          <div class="stat-icon"><i class="fas fa-face-smile"></i></div>
+          <div class="stat-number" data-target="20">0</div>
+          <div class="stat-plus">+</div>
+          <div class="stat-label">Happy Clients</div>
+        </div>
+        <div class="stat-card" data-aos>
+          <div class="stat-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="stat-number" data-target="3">0</div>
+          <div class="stat-plus">+</div>
+          <div class="stat-label">Years Learning</div>
+        </div>
+        <div class="stat-card" data-aos>
+          <div class="stat-icon"><i class="fas fa-film"></i></div>
+          <div class="stat-number" data-target="50">0</div>
+          <div class="stat-plus">+</div>
+          <div class="stat-label">Videos Edited</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header" data-aos>
+        <span class="section-tag">// 06. GET IN TOUCH</span>
+        <h2 class="section-title">Contact <span class="accent">Me</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" data-aos>
+          <h3>Let's Build Something <span class="accent">Amazing</span></h3>
+          <p>Have a project in mind? Need a website, video edit, or cybersecurity consultation? Reach out — I respond within 24 hours.</p>
+
+          <div class="contact-links">
+            <a href="https://wa.me/2349117619348" target="_blank" rel="noopener" class="contact-link whatsapp">
+              <i class="fab fa-whatsapp"></i>
+              <div>
+                <span>WhatsApp</span>
+                <small>+234 9117619348</small>
+              </div>
+            </a>
+            <a href="mailto:progressoyekunle939@gmail.com" class="contact-link email">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <span>Email</span>
+                <small>progressoyekunle939@gmail.com</small>
+              </div>
+            </a>
+            <a href="https://t.me/+2349117619348" target="_blank" rel="noopener" class="contact-link telegram">
+              <i class="fab fa-telegram"></i>
+              <div>
+                <span>Telegram</span>
+                <small>+2349117619348</small>
+              </div>
+            </a>
+            <a href="https://github.com/dev-martins688" target="_blank" rel="noopener" class="contact-link github">
+              <i class="fab fa-github"></i>
+              <div>
+                <span>GitHub</span>
+                <small>dev-martins688</small>
+              </div>
+            </a>
+            <a href="https://x.com/POyekunle69017" target="_blank" rel="noopener" class="contact-link twitter">
+              <i class="fab fa-x-twitter"></i>
+              <div>
+                <span>X (Twitter)</span>
+                <small>@POyekunle69017</small>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Form (EmailJS ready) -->
+        <div class="contact-form-wrap" data-aos>
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="userName">Your Name</label>
+              <input type="text" id="userName" name="user_name" placeholder="e.g. John Doe" required autocomplete="off" />
+            </div>
+            <div class="form-group">
+              <label for="userEmail">Email Address</label>
+              <input type="email" id="userEmail" name="user_email" placeholder="you@example.com" required autocomplete="off" />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="e.g. Website Project" required autocomplete="off" />
+            </div>
+            <button type="submit" class="btn btn-primary glow-btn full-width" id="submitBtn">
+              <i class="fas fa-paper-plane"></i> Send Request
+            </button>
+            <div id="formStatus" class="form-status"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="logo-bracket">&lt;</span>DevMartins<span class="logo-bracket">/&gt;</span>
+          <p>Building the web, one pixel at a time.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#services">Services</a>
+          <a href="#portfolio">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-socials">
+          <a href="https://github.com/dev-martins688" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://x.com/POyekunle69017" target="_blank" rel="noopener" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+          <a href="https://wa.me/2349117619348" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="mailto:progressoyekunle939@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          <a href="https://t.me/+2349117619348" target="_blank" rel="noopener" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Dev Martins.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back To Top -->
+  <button id="backToTop" aria-label="Back to top" title="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <div id="siteToast" class="site-toast" role="status" aria-live="polite">
+    <div class="toast-icon"><i class="fas fa-hammer" id="toastIcon"></i></div>
+    <div>
+      <strong id="toastTitle">Project coming soon</strong>
+      <span id="toastMessage">I'm still working on this. Please check back soon.</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
